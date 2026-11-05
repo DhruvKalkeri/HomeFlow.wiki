@@ -2,9 +2,8 @@
 
 ## 1. Dashboard
 
-![HomeFlow web dashboard](
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/b80eeda3-a527-457b-b69d-aaa86e6e4b6a" />
-)
+
 
 The HomeFlow dashboard screenshot shows a browser-based control interface with a dark hero section and a device-control area.
 
