@@ -1,4 +1,4 @@
-# HomeFlow — Smart Home Automation
+# HomeFlow - Smart Home Automation
 
 
 <img width="4160" height="720" alt="IMG-20260314-WA0034" src="https://github.com/user-attachments/assets/e094bcdf-fccd-455e-87bd-d3ab8471c59e" />
