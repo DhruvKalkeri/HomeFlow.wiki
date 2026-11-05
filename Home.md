@@ -22,11 +22,6 @@ The prototype combines embedded firmware, local IP networking, HTTP request hand
 | Relay outputs | GPIO 27, GPIO 26 and GPIO 25 |
 | Relay logic in supplied sketch | Active LOW (`LOW` = ON, `HIGH` = OFF) |
 
-## Project photograph
-
-The photograph below shows the external HomeFlow-branded enclosure used in the prototype presentation. The internal controller and relay wiring are not visible in this photograph.
-
-![HomeFlow prototype enclosure](HomeFlow-product.jpg)
 
 ## Documentation
 
