@@ -1,7 +1,7 @@
 # HomeFlow — Smart Home Automation
 
 
-<img width="3319" height="4160" alt="IMG-20260314-WA0034" src="https://github.com/user-attachments/assets/e094bcdf-fccd-455e-87bd-d3ab8471c59e" />
+<img width="4160" height="1080" alt="IMG-20260314-WA0034" src="https://github.com/user-attachments/assets/e094bcdf-fccd-455e-87bd-d3ab8471c59e" />
 
 **HomeFlow** is an ESP32-based smart-home automation prototype that provides browser-based control of three appliances over a local Wi-Fi network.
 
